@@ -1,0 +1,31 @@
+# Employee Info
+emp:
+  details:
+    eno: 1048
+    ename: Noor Mohammed Khan 
+    eaddrs: Khargone
+    # for array
+    favColors:
+      - red
+      - blue
+      - green
+    fav-Colors: [yellow, cyan, pink] 
+    # for List Collection
+    nickNames:
+      - bunny
+      - chunny
+      - tommy
+    # for set Collection
+    phoneNumbers:
+      - 999999999
+      - 777777777
+      - 888888888
+    idDetials:
+      aadhar: 567890
+      voterid: 123456
+      panNo: 4567890
+    Project:
+      pid: 3456
+      pname: openFX
+      paddrs: mombai
+      size: 7890
